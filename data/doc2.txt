@@ -1,0 +1,1 @@
+Machine earning is a subset of AI that involves training algorithms to learn from data.
